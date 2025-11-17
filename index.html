@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CUSTOMER SUPPORT TICKETING</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="sidebar">
+      <h2>Menu</h2>
+      <ul>
+        <li>Dashboard</li>
+        <li class="active">Tickets</li>
+        <li>Customers</li>
+        <li>Reports</li>
+        <li>Settings</li>
+      </ul>
+    </div>
+
+    <div class="main">
+      <header>
+        <h1>Support Tickets</h1>
+        <input type="text" placeholder="Search tickets..." />
+      </header>
+
+      <section class="cards">
+        <div class="card">
+          <p>Open Tickets</p>
+          <h3>12</h3>
+        </div>
+        <div class="card">
+          <p>In Progress</p>
+          <h3>5</h3>
+        </div>
+        <div class="card">
+          <p>Resolved</p>
+          <h3>23</h3>
+        </div>
+      </section>
+
+      <section class="tickets">
+        <h2>Ticket List</h2>
+        <table>
+          <tr>
+            <th>Title</th>
+            <th>Priority</th>
+            <th>Status</th>
+            <th>Date</th>
+          </tr>
+          <tr>
+            <td>Login issue on dashboard</td>
+            <td class="high">High</td>
+            <td class="open">Open</td>
+            <td>2025-10-17</td>
+          </tr>
+          <tr>
+            <td>Payment not processing</td>
+            <td class="medium">Medium</td>
+            <td class="progress">In Progress</td>
+            <td>2025-10-15</td>
+          </tr>
+          <tr>
+            <td>Unable to reset password</td>
+            <td class="low">Low</td>
+            <td class="resolved">Resolved</td>
+            <td>2025-10-10</td>
+          </tr>
+        </table>
+      </section>
+    </div>
+
+    <aside class="info">
+      <h2>Conversation Preview</h2>
+      <div class="chat">
+        <p><strong>Agent:</strong> Hello! How can I assist you today?</p>
+        <p><strong>Customer:</strong> I can’t log into my account.</p>
+        <p>
+          <strong>Agent:</strong> I’ll reset your credentials, please check your
+          email.
+        </p>
+        <p><strong>Customer:</strong> Got it, thanks!</p>
+      </div>
+    </aside>
+  </body>
+</html>
